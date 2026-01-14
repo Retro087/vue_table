@@ -252,11 +252,13 @@
               </td>
               <td v-for="month in months" :key="month.id">
                 <strong>{{
-                  formatItemValue(directCostsData[month.key])
+                  formatItemValue(operatingCostsTotal[month.key])
                 }}</strong>
               </td>
               <td class="col-total">
-                <strong>{{ formatItemValue(directCostsData.total) }}</strong>
+                <strong>{{
+                  formatItemValue(operatingCostsTotal.total)
+                }}</strong>
               </td>
             </tr>
 
